@@ -1179,6 +1179,7 @@ PRODUCT_PACKAGES += \
     libmialgo_sd \
     libmialgo_utils \
     libmialgoengine \
+    libmialgoengine2 \
     libmifpext \
     libminkdescriptor \
     libminksocket_vendor \
